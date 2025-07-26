@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 using System.Net;
 using System.Net.Http.Json;
 using System.Text.Json;

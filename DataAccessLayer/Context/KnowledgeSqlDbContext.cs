@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 using DataAccessLayer.Entities;
 using Microsoft.EntityFrameworkCore;
 

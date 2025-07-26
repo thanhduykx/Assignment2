@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 using System.Security.Claims;
 using BusinessObjects;
 using Microsoft.AspNetCore.Authorization;
