@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 namespace PresentationLayer.Security;
 
 public static class AuthorizationPolicies

@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 using BusinessObjects;
 using Microsoft.AspNetCore.Authorization;
 using PresentationLayer.Models;
