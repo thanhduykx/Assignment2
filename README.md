@@ -337,3 +337,11 @@ TestData/qa-test-50-vi-q-a.txt
 4. Đặt câu hỏi liên quan đến tài liệu môn học.
 5. Kiểm tra citation để biết câu trả lời lấy từ tài liệu nào.
 6. Nếu hệ thống báo không đủ dữ liệu, cần hỏi lại rõ hơn hoặc liên hệ lecturer/admin để bổ sung tài liệu.
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
